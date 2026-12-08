@@ -1,8 +1,7 @@
--- High-Value Transactions by Age and Transaction Type in the Last 90 Days:
+-- High-Value Wire Transfers and Cash Deposits in the Last 90 Days:
 
 SELECT 
     customer_id,
-    age,
     transaction_type,
     amount,
     location,
