@@ -34,7 +34,7 @@ WHERE
     AND t.amount > 20000;
 
 
--- Incoming Wires from Bordering Countries (Canada/Mexico):
+-- Incoming Wires from High-Risk Jurisdictions:
 
 SELECT 
     t.customer_id,
@@ -48,11 +48,11 @@ JOIN
     customers c ON t.customer_id = c.id
 WHERE 
     transaction_type = 'Incoming Wire'
-    AND c.country_of_origin IN ('Canada', 'Mexico')
+    AND c.country_of_origin IN ('North Korea', 'Iran')
     AND t.transaction_date BETWEEN '2025-01-01' AND '2025-03-31';
 
 
--- Transactions by Demographics and Risk Location:
+-- Large Wire Transfers to High-Risk Locations: 
 
 SELECT 
     customer_id,
