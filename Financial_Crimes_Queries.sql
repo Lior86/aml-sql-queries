@@ -1,4 +1,4 @@
-High-Value Transactions by Age and Transaction Type in the Last 90 Days:
+-- High-Value Transactions by Age and Transaction Type in the Last 90 Days:
 
 SELECT 
     customer_id,
@@ -17,7 +17,7 @@ ORDER BY
     transaction_date DESC;
 
 
-Transactions to High-Risk/Tax Haven Countries:
+-- Transactions to High-Risk/Tax Haven Countries:
 
 SELECT 
     t.customer_id,
@@ -34,7 +34,7 @@ WHERE
     AND t.amount > 20000;
 
 
-Incoming Wires from Bordering Countries (Canada/Mexico):
+-- Incoming Wires from Bordering Countries (Canada/Mexico):
 
 SELECT 
     t.customer_id,
@@ -52,7 +52,7 @@ WHERE
     AND t.transaction_date BETWEEN '2025-01-01' AND '2025-03-31';
 
 
-Transactions by Demographics and Risk Location:
+-- Transactions by Demographics and Risk Location:
 
 SELECT 
     customer_id,
