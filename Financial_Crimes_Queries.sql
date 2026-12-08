@@ -51,7 +51,7 @@ WHERE
     AND t.transaction_date BETWEEN '2025-01-01' AND '2025-03-31';
 
 
--- Large Wire Transfers to High-Risk Locations: 
+-- Large Wire Transfers to High-Risk Locations:
 
 SELECT 
     customer_id,
