@@ -56,8 +56,6 @@ WHERE
 
 SELECT 
     customer_id,
-    age,
-    gender,
     location,
     transaction_type,
     amount,
@@ -66,6 +64,5 @@ FROM
     transactions
 WHERE 
     location IN ('Dubai', 'Panama City', 'Zurich')
-    AND age BETWEEN 25 AND 40
     AND amount > 15000
     AND transaction_type = 'Wire Transfer';
