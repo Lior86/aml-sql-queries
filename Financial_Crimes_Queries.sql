@@ -46,7 +46,7 @@ FROM
 JOIN 
     customers c ON t.customer_id = c.id
 WHERE 
-        t.transaction_type = 'Incoming Wire'
+    t.transaction_type = 'Incoming Wire'
     AND c.country_of_origin IN ('North Korea', 'Iran')
     AND t.transaction_date BETWEEN '2025-01-01' AND '2025-03-31';
 
